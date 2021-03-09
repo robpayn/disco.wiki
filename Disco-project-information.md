@@ -1,4 +1,4 @@
-Example of using devtools to install the branch with the current test version.
+Example of using R devtools package to install the branch with the current test version.
 
 `
 devtools::install_github(
